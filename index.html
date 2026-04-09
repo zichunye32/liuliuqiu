@@ -13,7 +13,7 @@
     --border: rgba(64,63,68,0.18);
     --highlight: #FFFDF3;
     --shadow: 0 10px 30px rgba(64,63,68,0.10);
-    --song-w: 280px;
+    --song-w: 15em;
     --artist-w: 180px;
     --lang-w: 110px;
     --style-w: 170px;
@@ -194,11 +194,16 @@
     z-index: 1;
     background: rgba(255,255,255,0.9);
     box-shadow: 12px 0 18px -16px rgba(64,63,68,0.45);
+    white-space: normal;
+    word-break: break-all;
+    overflow-wrap: anywhere;
+    line-height: 1.45;
   }
 
   thead .song-col {
     z-index: 3;
     background: #e8a8bc;
+    white-space: normal;
   }
 
   .artist-col {
@@ -368,7 +373,7 @@
       padding: 0 14px 20px;
     }
     :root {
-      --song-w: 240px;
+      --song-w: 13.5em;
       --artist-w: 150px;
       --lang-w: 96px;
       --style-w: 150px;
@@ -608,6 +613,13 @@
   .copy-toast.show {
     opacity: 1;
     transform: translateX(-50%) translateY(0);
+  }
+
+
+  .song-col,
+  .song-col .song-copy,
+  .song-col .song-btn {
+    white-space: normal !important;
   }
 
 </style>
